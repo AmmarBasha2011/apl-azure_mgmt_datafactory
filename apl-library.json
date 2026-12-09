@@ -1,18 +1,19 @@
 {
-  "name": "azure_mgmt_datafactory",
-  "version": "1.0.0",
-  "title": "مكتبة azure_mgmt_datafactory للغة APL",
-  "description": "داتا فاكتوري. كلمات عربية للغة APL تلف حزمة azure.mgmt.datafactory.",
-  "entry": "azure_mgmt_datafactory_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "azure-mgmt-datafactory"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "azure_mgmt_datafactory"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-azure_mgmt_datafactory"
+ "name": "azure_mgmt_datafactory",
+ "version": "1.0.0",
+ "title": "مكتبة azure_mgmt_datafactory للغة APL",
+ "description": "داتا فاكتوري. كلمات عربية للغة APL تلف حزمة azure.mgmt.datafactory.",
+ "entry": "azure_mgmt_datafactory_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "azure-mgmt-datafactory"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "azure_mgmt_datafactory"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-azure_mgmt_datafactory",
+ "package": "azure"
 }
